@@ -1,6 +1,6 @@
 
 # EX 3A N Queens Problem - Backtracking Approach.
-## DATE: 20-09-2025
+## DATE: 25-08-2026
 ## AIM:
 To Write a Java program for N queens using backtracking approach.
 You are given an integer N. For a given N x N chessboard, find a way to place 'N' queens such that no queen can attack any other queen on the chessboard.
@@ -111,6 +111,6 @@ public class NQueens {
 The program successfully implemented and the ouput is verified. 
 
 ```
-Developed by: DILLI BABU K
-Register Number:  212224110015
+Developed by: THILAK RAJ .P
+Register Number: 212224040353
 ```
