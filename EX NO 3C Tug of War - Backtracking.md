@@ -1,6 +1,6 @@
 
 # EX 3C Tug of War problem - Backtracking.
-## DATE: 29-09-2025
+## DATE: 27-08-2026
 ## AIM:
 To write a Java program to for given constraints.
 Given an integer array nums, return true if you can partition the array into two subsets such that the sum of the elements in both subsets is equal or false otherwise.
@@ -66,6 +66,6 @@ public class Solution {
 The program successfully implemented and the expected output is verified.
 
 ```
-Developed by: DILLI BABU K
-Register Number:  212224110015
+Developed by: THILAK RAJ .P
+Register Number: 212224040353
 ```
